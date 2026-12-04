@@ -2,7 +2,7 @@
 galaxy_info:
   author: Tobias aka. TheDevMinerTV
   description: This Ansible role starts Grafana and Prometheus.
-  company: Netresearch DTT GmbH
+  company: Lufox Digital GmbH
   license: BSD
   min_ansible_version: 2.7
   platforms:
