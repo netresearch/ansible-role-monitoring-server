@@ -16,7 +16,7 @@ permissions: {}
 jobs:
   lint:
     name: Ansible Lint
-    uses: netresearch/.github/.github/workflows/ansible-lint.yml@main
+    uses: lufox-digital/.github/.github/workflows/ansible-lint.yml@main
     permissions:
       contents: read
     with:
@@ -25,6 +25,6 @@ jobs:
 
   yaml-lint:
     name: YAML Lint
-    uses: netresearch/.github/.github/workflows/lint-yaml.yml@main
+    uses: lufox-digital/.github/.github/workflows/lint-yaml.yml@main
     permissions:
       contents: read
